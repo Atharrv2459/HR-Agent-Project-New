@@ -1,0 +1,46 @@
+# Secrets and private local configuration
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+token.json
+token*.pickle
+*.pkl
+*.pem
+*.key
+.streamlit/secrets.toml
+candidates*.json
+!candidates.example.json
+private/
+data/
+uploads/
+resumes/
+*.db
+*.sqlite*
+*.csv
+*.xlsx
+*.pdf
+*.docx
+*.log
+
+# Python environments and build output
+myenv/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

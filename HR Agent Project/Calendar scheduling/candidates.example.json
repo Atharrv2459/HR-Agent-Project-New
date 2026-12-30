@@ -1,0 +1,11 @@
+[
+  {
+    "candidate_id": 1,
+    "candidate_name": "Demo Candidate",
+    "candidate_email": "candidate@example.com",
+    "hr_email": "hr@example.com",
+    "interview_date": "2030-01-15",
+    "start_time": "10:00",
+    "end_time": "10:30"
+  }
+]
